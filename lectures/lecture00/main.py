@@ -40,3 +40,7 @@ name = input("Same thing again, but the program will split first and last, retur
 first, last = name.split(" ")
 print(f"Hello, {first}!\n\n")
 
+
+##INT##
+
+# can practice on interactie mode in calculator.py 
